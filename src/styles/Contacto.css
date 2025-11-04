@@ -1,0 +1,115 @@
+/* HERO  */
+.hero-contacto {
+  position: relative;
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center; /* centra verticalmente */
+  justify-content: center; /* centra horizontalmente */
+  text-align: center;
+}
+
+/* Texto centrado completamente */
+.hero-title {
+  color: #dada49;
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+  animation: fadeInUp 2s ease forwards;
+  opacity: 0;
+  margin: 0;
+}
+
+    
+    
+
+  
+  /* SECCIÓN PRINCIPAL */
+  .contacto-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem;
+    padding: 4rem 2rem;
+    background-color: #f9f9f9;
+  }
+  
+  /* COLUMNA IZQUIERDA */
+  .contacto-info {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+  }
+  
+  .mapa iframe {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .texto-info {
+    margin-top: 1.5rem;
+    color: #636b72;
+    line-height: 1.6;
+  }
+  
+  /* COLUMNA DERECHA */
+  .form-contacto {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .form-contacto label {
+    color: #092533;
+    font-weight: 500;
+  }
+  
+  .form-contacto input,
+  .form-contacto textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .form-contacto input:focus,
+  .form-contacto textarea:focus {
+    border-color: #00A8E8;
+    box-shadow: 0 0 6px rgba(0, 168, 232, 0.4);
+  }
+  
+  /* BOTÓN */
+  .btn-enviar {
+    background-color: #003B73;
+    color: white;
+    border: none;
+    padding: 0.9rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .btn-enviar:hover {
+    background-color: #00A8E8;
+  }
+  
+  /* ANIMACIÓN */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  

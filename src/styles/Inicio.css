@@ -1,0 +1,233 @@
+.inicio {
+  margin-top: 60px; /* espacio por el navbar */
+}
+
+/* Hero (imagen principal) */
+.hero {
+  position: relative;
+  height: 60vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+/* Texto animado en el centro */
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #dada49;
+  text-align: center;
+  animation: fadeInUp 2s ease forwards;
+  opacity: 0;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+}
+
+/* Animación */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -40%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Botón Login */
+.login-btn {
+  position: absolute;
+  height: -100%s;
+  bottom: 40px;
+  right: 40px;
+  padding: 12px 24px;
+  background-color: #dada49;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #092533;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #636b72;
+  color: #ffffff;
+}
+
+/* Sección Quiénes Somos */
+.quienes-somos {
+  padding: 4rem 2rem;
+  background-color: #ffffff;
+  color: #092533;
+  text-align: center;
+}
+
+.quienes-somos h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #282828;
+  position: relative;
+  display: inline-block; /* para la línea decorativa */
+}
+
+.quienes-somos h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 3px;
+  background-color: #dada49;
+  border-radius: 2px;
+}
+
+.quienes-somos p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  color: #636b72;
+  line-height: 1.6;
+}
+
+/* Testimonios */
+.testimonios {
+  padding: 4rem 2rem;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.testimonios h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #282828;
+  position: relative;
+  display: inline-block; /* para la línea decorativa */
+}
+
+.testimonios h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  transform: translateX(-50%);
+  width: 110px;
+  height: 3px;
+  background-color: #dada49;
+  border-radius: 2px;
+}
+
+.testimonios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 10px #636b72;
+  text-align: left;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card p {
+  font-size: 1rem;
+  color: #636b72;
+  margin-bottom: 1rem;
+}
+
+.card h4 {
+  font-size: 1rem;
+  color: #092533;
+  font-weight: bold;
+}
+/* Iconos en los testimonios */
+.icono-persona {
+  font-size: 2.5rem;
+  color: #dada49; /* amarillo apagado */
+  margin-bottom: 10px;
+}
+
+/* Para centrar mejor los íconos dentro de las cards */
+.testimonios .card {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.testimonios .card:hover {
+  transform: translateY(-5px);
+}
+/* ===== BURBUJA DE WHATSAPP ===== */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 30px;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebe5d;
+  transform: scale(1.1);
+}
+
+.whatsapp-icon {
+  font-size: 35px;
+}
+.frase-login {
+  text-align: center;
+  font-size: 14px;
+  color: #333; /* gris oscuro, puedes cambiarlo */
+  cursor: pointer;
+  margin: 15px 0;
+  transition: color 0.3s ease;
+}
+
+.frase-login:hover {
+  color: #00A8E8; /* azul celeste al pasar el mouse */
+}
+
+
+
+
+

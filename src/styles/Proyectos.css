@@ -1,0 +1,121 @@
+/* ======== SECCIÓN HERO ======== */
+.hero-residencial {
+  position: relative;
+  height: 60vh; /* pantalla completa */
+  background-image: url("../assets/constructora.jpg"); /* 👈 imagen portada */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #dada49;
+  text-align: center;
+  animation: fadeInUp 2s ease forwards;
+  opacity: 0;
+  font-size: 2.5rem;
+  font-weight: bold;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+}
+
+/* ======== GALERÍA DE PROYECTOS ======== */
+.proyectos-galeria {
+  padding: 4rem 2rem;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.proyectos-galeria .titulo-principal {
+  color: #092533;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+}
+
+/* 👇 Línea decorativa debajo del título */
+.proyectos-galeria .titulo-principal::after {
+  content: "";
+  display: block;
+  width: 200px;
+  height: 3px;
+  background-color: #dada49; /* Amarillo apagado */
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.proyectos-galeria .subtitulo {
+  color: #636b72;
+  margin-bottom: 3rem;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.card-proyecto {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-proyecto:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card-proyecto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-proyecto h3 {
+  color: #003b73;
+  margin-top: 1rem;
+}
+
+.card-proyecto p {
+  color: #636b72;
+  padding: 0 1rem 1.5rem;
+}
+.proyectos-galeria .titulo-principal::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background-color: #dada49;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+/* ===== EFECTO DE CAMBIO ===== */
+.fade-image {
+  transition: opacity 1s ease-in-out;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.fade-image.antes {
+  opacity: 1;
+}
+
+.fade-image.despues {
+  opacity: 1;
+}
+

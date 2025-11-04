@@ -1,0 +1,22 @@
+/* Que el body ocupe toda la pantalla */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Layout principal */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Toda la altura de la ventana */
+}
+
+/* El main debe expandirse para empujar el footer hacia abajo */
+.main-content {
+  flex: 1;
+  display: flex;
+  align-items: center; /* Centrado vertical */
+  justify-content: center; /* Centrado horizontal */
+  padding: 2rem;
+}

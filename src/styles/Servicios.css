@@ -1,0 +1,129 @@
+.servicios {
+    margin-top: 60px;
+    color: #092533;
+  }
+  
+  /* Hero */
+  .servicios-hero {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+  }
+  
+  .servicios-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .servicios-hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #dada49;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    font-size: 2.5rem;
+    animation: fadeInUp 2s ease forwards;
+  }
+  
+  /* Intro */
+  .servicios-intro {
+    text-align: center;
+    padding: 3rem 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .servicios .servicios-intro h2 {
+    font-size: 2rem;
+    margin: 0 auto 1rem;
+    color: #092533;
+    display: inline-block;      /* necesario para que el ancho sea el del texto */
+    position: relative;         /* para posicionar el ::after respecto al h2 */
+    padding-bottom: 0.5rem;     /* espacio para la línea */
+  }
+
+  .servicios .servicios-intro h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;                  /* ajusta si quieres más separación: -6px, etc. */
+    width: 200px;                /* largo de la línea */
+    height: 2.5px;                /* grosor */
+    background-color: #dada49;  /* color de la línea (amarillo apagado) */
+    border-radius: 2px;
+  }
+  
+  .servicios-intro p {
+    font-size: 1.1rem;
+    color: #636b72;
+    line-height: 1.6;
+  }
+  
+  /* Grid */
+  .servicios-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 3rem 2rem;
+    background: #f9f9f9;
+  }
+  
+  .servicio-card {
+    flex: 1 1 300px;
+    max-width: 350px;
+    background: #ffffff;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 2rem;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .servicio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  }
+  
+  .servicio-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    color: #092533;
+    border-bottom: 2px solid #dada49;
+    padding-bottom: 0.5rem;
+    gap: 8px;
+  }
+  
+  .servicio-card ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .servicio-card ul li {
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: #444;
+  }
+  /* Iconos de servicios */
+.icono-servicio {
+  color: #dada49;         /* amarillo apagado */
+  margin-right: 10px;
+  font-size: 1.6rem;
+  vertical-align: middle;
+}
+
+/* Para que el título quede alineado con el icono */
+.servicio-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+  

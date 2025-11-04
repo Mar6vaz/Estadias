@@ -1,0 +1,156 @@
+.nosotros {
+    margin-top: 60px; /* espacio por el navbar fijo */
+  }
+  
+  /* Imagen superior */
+  .nosotros-hero {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+  }
+  
+  .nosotros-hero img {
+    width: 100%;
+    height: 90%;
+    object-fit: cover;
+  }
+  
+  .nosotros-hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #dada49;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    font-size: 2.5rem;
+    animation: fadeInUp 2s ease forwards;
+  }
+  
+  /* Visión y Misión */
+  .vision-mision {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 3rem 2rem;
+    background-color: #ffffff;
+    color: #092533;
+    justify-content: center;
+  }
+  
+  .vision, .mision {
+    flex: 1 1 400px;
+    max-width: 500px;
+  }
+  
+  .vision h2, .mision h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #282828;
+    position: relative;
+    display: inline-block; /* para la línea decorativa */
+  }
+  
+  .vision h2::after,
+  .mision h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -8px; /* separa la línea del título */
+    transform: translateX(-50%);
+    width: 50px; /* largo de la línea */
+    height: 3px; /* grosor de la línea */
+    background-color: #dada49; /* color de la línea */
+    border-radius: 2px; /* bordes redondeados opcional */
+  }
+  
+  .vision p, .mision p {
+    font-size: 1rem;
+    color: #636b72;
+    line-height: 1.6;
+  }
+  
+  /* Valores */
+  .valores {
+    padding: 3rem 2rem;
+    background-color: #f9f9f9;
+    text-align: center;
+  }
+  
+  .valores h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #282828;
+    position: relative;
+    display: inline-block; /* para la línea decorativa */
+  }
+  
+  .valores h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -8px;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 3px;
+    background-color: #dada49;
+    border-radius: 2px;
+  }
+  
+  .valores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* cajas más chicas */
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Flip Card */
+  .card {
+    perspective: 1000px;
+  }
+  
+  .card-inner {
+    position: relative;
+    width: 100%;
+    height: 220px; /* más bajo que antes */
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+  }
+  
+  .card:hover .card-inner {
+    transform: rotateY(180deg);
+  }
+  
+  .card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  
+  /* Frente */
+  .card-front {
+    background-color: #092533;
+    color: #ffffff;
+  }
+  
+  /* Reverso */
+  .card-back {
+    background-color: #dada49;
+    color: rgba(9, 37, 51, 0.6);
+    transform: rotateY(180deg);
+    font-size: 0.9rem;
+    font-weight: normal;
+    line-height: 1.4;
+  }
+  

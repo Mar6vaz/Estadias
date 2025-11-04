@@ -1,0 +1,186 @@
+/* === NAVBAR PRINCIPAL === */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #092533; /* Celeste oscuro */
+  color: #ffffff;
+  display: flex;
+  justify-content: flex-start; /* Todo hacia la izquierda */
+  align-items: center;
+  z-index: 1000;
+  gap: 100px;
+  padding: 10px 40px;
+}
+
+.logo img {
+  height: 65px; /* ajusta el tamaño del logo */
+  width: auto;
+  cursor: pointer;
+}
+
+/* === ENLACES PRINCIPALES === */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  margin-left: 800px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #dada49;
+}
+
+/* === DROPDOWN === */
+.dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown-title {
+  color: #ffffff;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* === MENÚ DESPLEGABLE === */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 2.5rem;
+  left: 0;
+  background-color: #092533;
+  list-style: none;
+  border-radius: 8px;
+  padding: 0.5rem 0;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  z-index: 5000; /* asegura que quede encima */
+  pointer-events: auto;
+}
+
+/* === ÍTEMS DEL MENÚ DESPLEGABLE === */
+.dropdown-menu li {
+  margin: 0;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 18px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.dropdown-menu a:hover {
+  background-color: #00A8E8;
+  color: #003B73;
+}
+
+/* === MOSTRAR MENÚ DESPLEGABLE AL PASAR EL CURSOR === */
+.dropdown:hover .dropdown-menu,
+.dropdown-menu:hover {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* === CORRECCIÓN FINAL: ALINEAR TODO A LA IZQUIERDA === */
+/* mueve un poco hacia la izquierda */
+
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .navbar ul {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 15px !important;
+  }
+
+  .dropdown-menu {
+    left: 0 !important;
+    transform: none !important;
+  }
+}
+/* HAMBURGUESA */
+.hamburger {
+  display: none; /* oculto en escritorio */
+  font-size: 2rem;
+  cursor: pointer;
+  color: #ffffff;
+  z-index: 2000;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 65px; /* debajo del navbar */
+    left: -100%; /* oculto inicialmente */
+    flex-direction: column;
+    width: 100%;
+    background-color: #092533;
+    transition: left 0.3s ease;
+    padding: 1rem 0;
+    gap: 0;
+    z-index: 999;
+  }
+
+  /* Mostrar menú al hacer clic */
+  .nav-links.active {
+    left: 0;
+  }
+
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+  }
+
+  .nav-links li a,
+  .dropdown-title {
+    display: block;
+    padding: 15px 0;
+  }
+
+  /* Dropdown en móvil */
+  .dropdown-menu {
+    display: none;
+    flex-direction: column;
+    background-color: #092533;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .dropdown.active .dropdown-menu {
+    display: flex;
+    max-height: 500px; /* suficiente para todos los items */
+  }
+}
