@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "../styles/Navbar.css";
-import logo from "../assets/logoar.png";
+import logo from "../assets/logoar1.png";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -36,8 +36,8 @@ export default function Navbar() {
             Proyectos ▾
           </span>
           <ul className="dropdown-menu">
-            <li><Link to="/proyectos/edificios-comerciales" onClick={() => setMenuOpen(false)}>Edificios Comerciales</Link></li>
-            <li><Link to="/proyectos/edificios-residenciales" onClick={() => setMenuOpen(false)}>Edificios Residenciales</Link></li>
+            {/* <li><Link to="/proyectos/edificios-comerciales" onClick={() => setMenuOpen(false)}>Edificios Comerciales</Link></li> */}
+            {/* <li><Link to="/proyectos/edificios-residenciales" onClick={() => setMenuOpen(false)}>Edificios Residenciales</Link></li> */}
             <li><Link to="/proyectos/fraccionamientos" onClick={() => setMenuOpen(false)}>Fraccionamientos</Link></li>
             <li><Link to="/proyectos/remodelaciones" onClick={() => setMenuOpen(false)}>Remodelaciones</Link></li>
           </ul>

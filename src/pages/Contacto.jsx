@@ -1,6 +1,6 @@
 import React from "react";
 import "../styles/Contacto.css";
-import heroContacto from "../assets/Nosotros1.jpg"; // 👈 reemplaza por tu imagen real
+import heroContacto from "../assets/Contacto.jpg"; //reemplaza por tu imagen real
 
 export default function Contacto() {
   return (
@@ -10,7 +10,7 @@ export default function Contacto() {
         className="hero-contacto"
         style={{ backgroundImage: `url(${heroContacto})` }}
       >
-        <h1 className="hero-title">Contacto</h1>
+        <h1 className="hero-title">CONTACTO</h1>
       </section>
 
       {/* ===== CONTENIDO ===== */}

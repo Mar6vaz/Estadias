@@ -1,6 +1,6 @@
 import React from "react";
 import "../styles/Nosotros.css";
-import aboutImage from "../assets/Nosotros1.jpg"; 
+import aboutImage from "../assets/Nosotros.jpg"; 
 
 export default function Nosotros() {
   const valores = [

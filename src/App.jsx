@@ -8,8 +8,8 @@ import Servicios from "./pages/Servicios";
 import Contacto from "./pages/Contacto";
 
 // ✅ Subpáginas de proyectos
-import EdificiosComerciales from "./pages/EdificiosComerciales";
-import EdificiosResidenciales from "./pages/EdificiosResidenciales";
+// import EdificiosComerciales from "./pages/EdificiosComerciales";
+// import EdificiosResidenciales from "./pages/EdificiosResidenciales";
 import Fraccionamientos from "./pages/Fraccionamientos";
 import Remodelaciones from "./pages/Remodelaciones";
 
@@ -23,8 +23,8 @@ function App() {
         <Route path="/servicios" element={<Servicios />} />
         <Route path="/contacto" element={<Contacto />} />
         {/* ✅ Subrutas de proyectos */}
-        <Route path="/proyectos/edificios-comerciales" element={<EdificiosComerciales />} />
-        <Route path="/proyectos/edificios-residenciales" element={<EdificiosResidenciales />} />
+        {/* <Route path="/proyectos/edificios-comerciales" element={<EdificiosComerciales />} />
+        <Route path="/proyectos/edificios-residenciales" element={<EdificiosResidenciales />} /> */}
         <Route path="/proyectos/fraccionamientos" element={<Fraccionamientos />} />
         <Route path="/proyectos/remodelaciones" element={<Remodelaciones />} />
       </Routes>

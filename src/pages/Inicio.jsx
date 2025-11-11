@@ -48,13 +48,13 @@ export default function Inicio() {
           <div className="card">
             <FaUserCircle className="icono-persona" />
             <p>“Me entregaron mi casa antes de lo previsto y con una calidad increíble. ¡Recomendados!”</p>
-            <h4>- María López</h4>
+            <h4>- María Rodarte</h4>
           </div>
 
           <div className="card">
             <FaUserCircle className="icono-persona" />
             <p>“Un equipo que escucha y entiende las necesidades del cliente. Estoy muy satisfecho.”</p>
-            <h4>- Carlos Ramírez</h4>
+            <h4>- Carlos Ortiz</h4>
           </div>
         </div>
       </section>

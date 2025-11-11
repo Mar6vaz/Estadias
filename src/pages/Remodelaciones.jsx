@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from "react";
 import "../styles/Proyectos.css";
-import antes1 from "../assets/antes.png";
-import despues1 from "../assets/despues.png";
-import antes2 from "../assets/edificio3.jpg";
-import despues2 from "../assets/edificio1.jpg";
-import heroRemodel from "../assets/nosotros.jpg";
+import antes1 from "../assets/Antes.png";
+import despues1 from "../assets/Despues.png";
+import antes2 from "../assets/Antes2.jpeg";
+import despues2 from "../assets/Despues2.jpeg";
+import heroRemodel from "../assets/Remodelacion.jpg";
 
 export default function Remodelaciones() {
   // Estado para alternar entre antes y después
@@ -44,7 +44,7 @@ export default function Remodelaciones() {
               alt="Remodelación 1"
               className={`fade-image ${mostrarAntes ? "antes" : "despues"}`}
             />
-            <h3>Casa Moderna</h3>
+            <h3>Casa Remodelada</h3>
             <p>Transformación completa de interiores y fachada.</p>
           </div>
 
@@ -55,8 +55,8 @@ export default function Remodelaciones() {
               alt="Remodelación 2"
               className={`fade-image ${mostrarAntes ? "antes" : "despues"}`}
             />
-            <h3>Oficina Renovada</h3>
-            <p>Nuevo diseño funcional con un estilo contemporáneo.</p>
+            <h3>Remodelación Fachada</h3>
+            <p>Nuevo diseño de fachadas.</p>
           </div>
         </div>
       </section>

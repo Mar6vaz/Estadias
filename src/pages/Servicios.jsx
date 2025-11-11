@@ -1,6 +1,6 @@
 import React from "react";
 import "../styles/Servicios.css";
-import serviciosHero from "../assets/constructora.jpg";
+import serviciosHero from "../assets/Fracc.jpg";
 
 // Importamos íconos desde react-icons
 import { FaProjectDiagram, FaBuilding, FaTools } from "react-icons/fa";
